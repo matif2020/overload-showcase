@@ -4,7 +4,13 @@
 
 1v1 psychic duels in an anime-style town. Shove, grab and throw the environment with telekinesis. Taking damage fills your OVERLOAD meter, and at 100% you power up for 20 seconds.
 
-**Demo:** _video coming soon_
+**Demo:**
+
+
+
+https://github.com/user-attachments/assets/329b6848-aa42-42b5-9648-f7f1ecf96195
+
+
 
 ## What I built
 
